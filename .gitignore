@@ -1,0 +1,18 @@
+# Persönliche Zugangsdaten – niemals veröffentlichen
+firmware/roxy_epaper/wifi_config.h
+
+# Eigene eingebaute Motive (Lizenz selbst prüfen)
+firmware/roxy_epaper/cup2_bitmap.h
+
+# Arduino-Build-Ausgaben
+build/
+firmware/roxy_epaper/build/
+
+# Bluetooth-Mitschnitte enthalten Geräteadressen
+*.pklg
+*.btsnoop
+
+# System
+.DS_Store
+__pycache__/
+*.pyc
